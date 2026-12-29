@@ -86,5 +86,5 @@ This project demonstrates practical experience with Python, working with dataset
 **Daniel Adebote**
 
 - GitHub: [ADEBOTE-DANIEL](https://github.com/ADEBOTE-DANIEL)
-- LinkedIn: [Daniel Adebote](https://www.linkedin.com/in/daniel-adebote-4683093b2)
+- LinkedIn: [Daniel Adebote](https://www.linkedin.com/in/daniel-adebote-37101833a)
 - Portfolio: [danieladebote-portfolio.onrender.com](https://danieladebote-portfolio.onrender.com)
